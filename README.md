@@ -98,11 +98,12 @@ This section includes Predictive Coding Network (PCN, i.e., energy-based models)
 4. [Connectome](https://www.humanconnectome.org/software/connectome-workbench)
 5. [Disconnectome](http://165.232.73.88/)
 6. [Functional Connectome](https://github.com/NotaCS/Functionnectome)
-7. [Neuosynth](https://neurosynth.org/)
-8. [Neurosynth-compose](https://compose.neurosynth.org/)
-9. [Neurovault](https://neurovault.org/)
-10. [OpenNeuro](https://openneuro.org/)
-11. [OpenSyllabusGalaxiy_PsychoSocialMotif_in_onlinebookcitations](https://galaxy.opensyllabus.org/)
+7. [NeuroQuery](https://neuroquery.org/) <i>New versions of NeuroSynth</i>
+8. [Neuosynth](https://neurosynth.org/)
+9. [Neurosynth-compose](https://compose.neurosynth.org/)
+10. [Neurovault](https://neurovault.org/)
+11. [OpenNeuro](https://openneuro.org/)
+12. [OpenSyllabusGalaxiy_PsychoSocialMotif_in_onlinebookcitations](https://galaxy.opensyllabus.org/)
 
 
 ## Fechnerian Scaling / Finsler Geometry in Psychology
